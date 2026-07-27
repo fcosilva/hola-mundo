@@ -1,3 +1,3 @@
 # Hola mundo
-versión: 0.1
+versión: 0.2
 
